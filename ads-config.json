@@ -13,14 +13,14 @@
     "reviewMaxPrompts": 4
   },
   "apps": {
-    "com.jdeg.bonbonmatch":    { "interstitialId": "" },
-    "com.jdeg.towerblocks":    { "interstitialId": "" },
-    "com.jdeg.juicyslice":     { "interstitialId": "" },
-    "com.jdeg.bounceback":     { "interstitialId": "" },
-    "com.jdeg.chromaincident": { "interstitialId": "" },
-    "com.jdeg.boingup":        { "interstitialId": "" },
-    "com.jdeg.fireflyflight":  { "interstitialId": "" },
-    "com.jdeg.ninjavsevilcorp": { "interstitialId": "" },
-    "com.jdeg.sunsetracer":    { "interstitialId": "" }
+    "com.jdeg.bonbonmatch":    { "interstitialId": "", "testMode": true },
+    "com.jdeg.towerblocks":    { "interstitialId": "", "testMode": true },
+    "com.jdeg.juicyslice":     { "interstitialId": "", "testMode": true },
+    "com.jdeg.bounceback":     { "interstitialId": "", "testMode": true },
+    "com.jdeg.chromaincident": { "interstitialId": "", "testMode": true },
+    "com.jdeg.boingup":        { "interstitialId": "", "testMode": true },
+    "com.jdeg.fireflyflight":  { "interstitialId": "", "testMode": true },
+    "com.jdeg.ninjavsevilcorp": { "interstitialId": "", "testMode": true },
+    "com.jdeg.sunsetracer":    { "interstitialId": "", "testMode": true }
   }
 }
