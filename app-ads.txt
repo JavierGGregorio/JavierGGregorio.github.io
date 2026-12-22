@@ -1,0 +1,4 @@
+# app-ads.txt de JDG Development
+# Cuando tengas la cuenta de AdMob: borra el "#" del principio de la linea de abajo y reemplaza
+# pub-XXXXXXXXXXXXXXXX por tu ID de editor (AdMob > Configuracion > Informacion de la cuenta).
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

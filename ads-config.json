@@ -1,0 +1,26 @@
+{
+  "_comment": "Anuncios y calificacion de las apps de JDG Development. Los cambios llegan a los telefonos la proxima vez que abren el juego (puede tardar unos 10 minutos por el cache de GitHub Pages). Ver README.md.",
+  "version": 1,
+  "defaults": {
+    "adsEnabled": true,
+    "testMode": false,
+    "firstBreak": 2,
+    "everyBreaks": 2,
+    "minIntervalSeconds": 90,
+    "startDelaySeconds": 45,
+    "reviewEnabled": true,
+    "reviewMinEvents": 3,
+    "reviewMaxPrompts": 4
+  },
+  "apps": {
+    "com.jdeg.bonbonmatch":    { "interstitialId": "" },
+    "com.jdeg.towerblocks":    { "interstitialId": "" },
+    "com.jdeg.juicyslice":     { "interstitialId": "" },
+    "com.jdeg.bounceback":     { "interstitialId": "" },
+    "com.jdeg.chromaincident": { "interstitialId": "" },
+    "com.jdeg.boingup":        { "interstitialId": "" },
+    "com.jdeg.fireflyflight":  { "interstitialId": "" },
+    "com.jdeg.ninjavsevilcorp": { "interstitialId": "" },
+    "com.jdeg.sunsetracer":    { "interstitialId": "" }
+  }
+}
