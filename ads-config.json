@@ -21,6 +21,8 @@
     "com.jdeg.boingup":        { "interstitialId": "", "testMode": true },
     "com.jdeg.fireflyflight":  { "interstitialId": "", "testMode": true },
     "com.jdeg.ninjavsevilcorp": { "interstitialId": "", "testMode": true },
-    "com.jdeg.sunsetracer":    { "interstitialId": "", "testMode": true }
+    "com.jdeg.sunsetracer":    { "interstitialId": "", "testMode": true },
+    "com.jdeg.voltbots":       { "interstitialId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 120 },
+    "com.jdeg.clayfield":      { "interstitialId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 120 }
   }
 }
