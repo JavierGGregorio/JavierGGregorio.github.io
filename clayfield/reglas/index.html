@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reglas de Clayfield Online · Clayfield Online rules — JDG Development</title>
+<meta name="description" content="Reglas del modo Online de Clayfield, de JDG Development.">
+<style>
+  :root { --ink: #1d2433; --muted: #5b6478; --line: #e3e6ee; --accent: #3a6df0; --bg: #f7f8fb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0; }
+  h2 { font-size: 1.15rem; margin: 2em 0 .4em; }
+  p, li { color: var(--ink); }
+  .muted { color: var(--muted); font-size: .95rem; }
+  .langs { display: flex; gap: 6px; }
+  .langs button { font: inherit; font-size: .9rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  section[lang] { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 8px 24px 24px; margin-top: 16px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  .apps { columns: 2; column-gap: 24px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); }
+  @media (max-width: 640px) {
+    table, tbody, tr, td { display: block; }
+    tr:first-child { display: none; }
+    tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    td { padding: 2px 0; border: 0; }
+    td + td { color: var(--muted); }
+    [lang="es"] td:nth-child(2)::before { content: 'Para qué: '; font-weight: 600; } [lang="es"] td:nth-child(3)::before { content: 'Hasta cuándo: '; font-weight: 600; }
+    [lang="en"] td:nth-child(2)::before { content: 'What for: '; font-weight: 600; } [lang="en"] td:nth-child(3)::before { content: 'For how long: '; font-weight: 600; }
+    [lang="pt"] td:nth-child(2)::before { content: 'Para quê: '; font-weight: 600; } [lang="pt"] td:nth-child(3)::before { content: 'Até quando: '; font-weight: 600; }
+  }
+  @media (max-width: 520px) { .apps { columns: 1; } section[lang] { padding: 4px 16px 18px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title">Reglas de Clayfield Online</h1>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">Español</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+      <button type="button" data-lang="pt" aria-pressed="false">Português</button>
+    </div>
+  </header>
+  <p class="muted">JDG Development · Última actualización / Last updated: 25-12-2026</p>
+
+  <section lang="es">
+<p>Estas reglas valen para el modo Online de Clayfield. Las aceptás al tocar «Tengo 13 años o más y acepto las reglas» antes de tu primera partida. Para jugar contra bots no hacen falta.</p>
+
+    <h2>Quién puede jugar online</h2>
+    <p>Personas de 13 años o más. Si la clasificación del juego en tu país pide más edad, vale esa.</p>
+
+    <h2>Qué no se permite</h2>
+    <p>En tu nombre, en el chat, por voz o con tu forma de jugar:</p>
+    <ul>
+      <li>Insultos, amenazas, acoso, o discriminación por origen, religión, género, orientación sexual, discapacidad o cualquier otro motivo.</li>
+      <li>Contenido sexual. Si involucra a <a href="#menores">menores</a>, la tolerancia es cero.</li>
+      <li>Promover la violencia real, las autolesiones, las drogas, las estafas o algo ilegal.</li>
+      <li>Pedir o publicar datos personales, tuyos o de otros: teléfono, dirección, escuela, contraseñas.</li>
+      <li>Hacer publicidad, repetir mensajes o hacerte pasar por otra persona.</li>
+      <li>Hacer trampa o usar versiones modificadas del juego.</li>
+      <li>Denunciar sin motivo.</li>
+    </ul>
+
+    <h2>Si alguien te molesta</h2>
+    <p>Abrí la tabla de puntajes y tocá a esa persona. Podés:</p>
+    <ul>
+      <li><strong>Silenciar:</strong> dejás de ver lo que escribe y de oír su voz.</li>
+      <li><strong>Bloquear:</strong> la partida rápida no los vuelve a juntar, y esa persona no puede invitarte ni pedirte amistad.</li>
+      <li><strong>Denunciar:</strong> elegís el motivo, y nos llega con sus últimos mensajes de chat.</li>
+    </ul>
+    <p>Además, el chat tapa solo las malas palabras.</p>
+
+    <h2>Qué pasa con las denuncias</h2>
+    <p>Las revisamos. Según la gravedad, le cambiamos el nombre a la persona, le quitamos el chat y la voz por un tiempo, le suspendemos el modo Online o borramos su perfil.
+      Si tres personas distintas denuncian a alguien el mismo día por insultos, por su nombre o por otro motivo que no sea hacer trampa o no jugar, pierde el chat y la voz por 24 horas sin esperar la revisión.</p>
+    <p>¿Creés que fue un error? Escribinos con tu código de amigo.</p>
+
+    <h2 id="menores">Seguridad de los menores</h2>
+    <p>Clayfield Online prohíbe toda forma de abuso y explotación sexual infantil (CSAE): el contenido sexual con menores, acercarse a un menor con fines sexuales, chantajearlo, o pedirle fotos o citas.
+      Cuando lo sabemos, cerramos el perfil, borramos el contenido y lo denunciamos a las autoridades.</p>
+    <p>Si ves algo así, denuncialo desde el juego o escribinos a <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a>. Si alguien corre peligro, llamá primero a la policía o al número de emergencias de tu país.</p>
+
+    <h2>Cómo funciona una partida</h2>
+    <ul>
+      <li>La partida corre en el teléfono de una de las personas de la sala, y pasa a otro si esa persona se va.</li>
+      <li>Los teléfonos se conectan directamente entre sí siempre que pueden, así que los demás de la sala podrían averiguar tu dirección IP.</li>
+      <li>Usa datos: unos 55 MB por hora, y hasta unos 340 MB por hora si tu teléfono es el que lleva la partida. Con Wi-Fi no gasta tu plan.</li>
+      <li>El modo Online es gratis. Puede tener cortes, cambiar o cerrar: no podemos prometer que esté siempre disponible.</li>
+    </ul>
+
+    <h2>Monedas</h2>
+    <p>Las monedas se ganan jugando o, si querés, mirando un anuncio, y solo cambian el aspecto de las armas. No se compran con dinero, no se venden, no se pasan a otra persona y no valen nada fuera del juego.
+      Se guardan en tu teléfono: si desinstalás el juego, se pierden.</p>
+
+    <h2>Privacidad y contacto</h2>
+    <p><a href="../../privacy/?lang=es">Política de privacidad</a> · <a href="../borrar-datos/?lang=es">Borrar tus datos</a> · <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a></p>
+  </section>
+
+  <section lang="en" hidden>
+<p>These rules are for the Online mode of Clayfield. You accept them by tapping “I am 13 or older and I accept the rules” before your first match. Playing against bots does not need them.</p>
+
+    <h2>Who can play online</h2>
+    <p>People aged 13 or older. If the game's rating in your country asks for a higher age, that one applies.</p>
+
+    <h2>What is not allowed</h2>
+    <p>In your name, in the chat, by voice or in the way you play:</p>
+    <ul>
+      <li>Insults, threats, harassment, or discrimination over origin, religion, gender, sexual orientation, disability or anything else.</li>
+      <li>Sexual content. If it involves <a href="#child-safety">minors</a>, there is zero tolerance.</li>
+      <li>Promoting real violence, self-harm, drugs, scams or anything illegal.</li>
+      <li>Asking for or sharing personal details, yours or anyone's: phone number, address, school, passwords.</li>
+      <li>Advertising, repeating messages or pretending to be someone else.</li>
+      <li>Cheating or using modified versions of the game.</li>
+      <li>Reporting people without a reason.</li>
+    </ul>
+
+    <h2>If someone bothers you</h2>
+    <p>Open the scores and tap that person. You can:</p>
+    <ul>
+      <li><strong>Silence:</strong> you no longer see what they write or hear their voice.</li>
+      <li><strong>Block:</strong> quick match will not put you together again, and they cannot invite you or ask to be your friend.</li>
+      <li><strong>Report:</strong> you choose the reason, and it reaches us with their last chat messages.</li>
+    </ul>
+    <p>The chat also hides swear words by itself.</p>
+
+    <h2>What happens with reports</h2>
+    <p>We review them. Depending on how serious it is, we change the person's name, take away their chat and voice for a while, suspend their online play or delete their profile.
+      If three different people report someone on the same day for insults, for their name or for any reason other than cheating or not playing, that person loses chat and voice for 24 hours without waiting for the review.</p>
+    <p>Do you think it was a mistake? Write to us with your friend code.</p>
+
+    <h2 id="child-safety">Child safety</h2>
+    <p>Clayfield Online prohibits every form of child sexual abuse and exploitation (CSAE): sexual content involving minors, approaching a minor for sexual purposes, blackmailing them, or asking them for photos or to meet.
+      When we learn of it, we close the profile, remove the content and report it to the authorities.</p>
+    <p>If you see anything like this, report it from the game or write to <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a>. If someone is in danger, call the police or your country's emergency number first.</p>
+
+    <h2>How a match works</h2>
+    <ul>
+      <li>The match runs on the phone of one of the people in the room, and moves to another one if that person leaves.</li>
+      <li>Phones connect directly with each other whenever they can, so others in the room could find out your IP address.</li>
+      <li>It uses data: about 55 MB an hour, and up to about 340 MB an hour if your phone is the one that runs the match. On Wi-Fi it does not use up your plan.</li>
+      <li>Online mode is free. It may have outages, change or close: we cannot promise that it will always be available.</li>
+    </ul>
+
+    <h2>Coins</h2>
+    <p>Coins are earned by playing or, if you want, by watching an ad, and they only change the look of your guns. They cannot be bought with money, sold or given to anyone else, and are worth nothing outside the game.
+      They are kept on your phone: if you uninstall the game, they are lost.</p>
+
+    <h2>Privacy and contact</h2>
+    <p><a href="../../privacy/?lang=en">Privacy policy</a> · <a href="../borrar-datos/?lang=en">Delete your data</a> · <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a></p>
+  </section>
+
+  <section lang="pt" hidden>
+<p>Estas regras valem para o modo Online do Clayfield. Você as aceita ao tocar em «Tenho 13 anos ou mais e aceito as regras» antes da sua primeira partida. Para jogar contra bots elas não são necessárias.</p>
+
+    <h2>Quem pode jogar online</h2>
+    <p>Pessoas de 13 anos ou mais. Se a classificação do jogo no seu país pedir mais idade, vale essa.</p>
+
+    <h2>O que não é permitido</h2>
+    <p>No seu nome, no chat, por voz ou no seu jeito de jogar:</p>
+    <ul>
+      <li>Insultos, ameaças, assédio, ou discriminação por origem, religião, gênero, orientação sexual, deficiência ou qualquer outro motivo.</li>
+      <li>Conteúdo sexual. Se envolver <a href="#seguranca-de-menores">menores</a>, a tolerância é zero.</li>
+      <li>Promover violência real, automutilação, drogas, golpes ou algo ilegal.</li>
+      <li>Pedir ou publicar dados pessoais, seus ou de outros: telefone, endereço, escola, senhas.</li>
+      <li>Fazer propaganda, repetir mensagens ou se passar por outra pessoa.</li>
+      <li>Trapacear ou usar versões modificadas do jogo.</li>
+      <li>Denunciar sem motivo.</li>
+    </ul>
+
+    <h2>Se alguém incomodar você</h2>
+    <p>Abra o placar e toque nessa pessoa. Você pode:</p>
+    <ul>
+      <li><strong>Silenciar:</strong> você deixa de ver o que ela escreve e de ouvir a voz dela.</li>
+      <li><strong>Bloquear:</strong> a partida rápida não junta vocês de novo, e essa pessoa não pode convidar você nem pedir amizade.</li>
+      <li><strong>Denunciar:</strong> você escolhe o motivo, e a denúncia chega com as últimas mensagens de chat dessa pessoa.</li>
+    </ul>
+    <p>Além disso, o chat esconde os palavrões sozinho.</p>
+
+    <h2>O que acontece com as denúncias</h2>
+    <p>Nós as revisamos. Conforme a gravidade, trocamos o nome da pessoa, tiramos o chat e a voz por um tempo, suspendemos o modo Online ou apagamos o perfil.
+      Se três pessoas diferentes denunciarem alguém no mesmo dia por insultos, pelo nome ou por outro motivo que não seja trapacear ou não jogar, essa pessoa perde o chat e a voz por 24 horas sem esperar a revisão.</p>
+    <p>Acha que foi um engano? Escreva para nós com o seu código de amigo.</p>
+
+    <h2 id="seguranca-de-menores">Segurança de menores</h2>
+    <p>O Clayfield Online proíbe toda forma de abuso e exploração sexual infantil (CSAE): conteúdo sexual com menores, aproximar-se de um menor com fins sexuais, chantageá-lo, ou pedir fotos ou encontros.
+      Quando ficamos sabendo, encerramos o perfil, apagamos o conteúdo e denunciamos às autoridades.</p>
+    <p>Se você vir algo assim, denuncie pelo jogo ou escreva para <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a>. Se alguém estiver em perigo, ligue primeiro para a polícia ou para o número de emergência do seu país.</p>
+
+    <h2>Como funciona uma partida</h2>
+    <ul>
+      <li>A partida roda no celular de uma das pessoas da sala, e passa para outro se essa pessoa sair.</li>
+      <li>Os celulares se conectam diretamente entre si sempre que podem, então os outros da sala poderiam descobrir o seu endereço IP.</li>
+      <li>Usa dados: cerca de 55 MB por hora, e até uns 340 MB por hora se for o seu celular que leva a partida. No Wi-Fi não gasta o seu plano.</li>
+      <li>O modo Online é grátis. Pode ter interrupções, mudar ou fechar: não podemos prometer que esteja sempre disponível.</li>
+    </ul>
+
+    <h2>Moedas</h2>
+    <p>As moedas são ganhas jogando ou, se você quiser, assistindo a um anúncio, e só mudam a aparência das armas. Não podem ser compradas com dinheiro, vendidas nem passadas para outra pessoa, e não valem nada fora do jogo.
+      Ficam guardadas no seu celular: se você desinstalar o jogo, elas se perdem.</p>
+
+    <h2>Privacidade e contato</h2>
+    <p><a href="../../privacy/?lang=pt">Política de privacidade</a> · <a href="../borrar-datos/?lang=pt">Apagar os seus dados</a> · <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a></p>
+  </section>
+</main>
+<script>
+  (function () {
+    var titles = { es: 'Reglas de Clayfield Online', en: 'Clayfield Online rules', pt: 'Regras do Clayfield Online' };
+    function show(lang) {
+      document.querySelectorAll('section[lang]').forEach(function (s) { s.hidden = s.lang !== lang; });
+      document.querySelectorAll('.langs button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+      document.documentElement.lang = lang;
+      document.getElementById('title').textContent = titles[lang];
+    }
+    document.querySelectorAll('.langs button').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.lang); }); });
+    var q = /[?&]lang=(es|en|pt)/.exec(location.search), own = (/^(es|pt)\b/i.exec(navigator.language || '') || ['en'])[0].toLowerCase();
+    show(q ? q[1] : own);
+  })();
+</script>
+</body>
+</html>

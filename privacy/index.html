@@ -22,6 +22,18 @@
   ul { padding-left: 1.2em; }
   a { color: var(--accent); }
   .apps { columns: 2; column-gap: 24px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); }
+  @media (max-width: 640px) {
+    table, tbody, tr, td { display: block; }
+    tr:first-child { display: none; }
+    tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    td { padding: 2px 0; border: 0; }
+    td + td { color: var(--muted); }
+    [lang="es"] td:nth-child(2)::before { content: 'Para qué: '; font-weight: 600; } [lang="es"] td:nth-child(3)::before { content: 'Hasta cuándo: '; font-weight: 600; }
+    [lang="en"] td:nth-child(2)::before { content: 'What for: '; font-weight: 600; } [lang="en"] td:nth-child(3)::before { content: 'For how long: '; font-weight: 600; }
+    [lang="pt"] td:nth-child(2)::before { content: 'Para quê: '; font-weight: 600; } [lang="pt"] td:nth-child(3)::before { content: 'Até quando: '; font-weight: 600; }
+  }
   @media (max-width: 520px) { .apps { columns: 1; } section[lang] { padding: 4px 16px 18px; } }
 </style>
 </head>
@@ -32,9 +44,10 @@
     <div class="langs" role="group" aria-label="Idioma / Language">
       <button type="button" data-lang="es" aria-pressed="true">Español</button>
       <button type="button" data-lang="en" aria-pressed="false">English</button>
+      <button type="button" data-lang="pt" aria-pressed="false">Português</button>
     </div>
   </header>
-  <p class="muted">JDG Development · Última actualización / Last updated: 23-12-2026</p>
+  <p class="muted">JDG Development · Última actualización / Last updated: 25-12-2026</p>
 
   <!-- ===================================================== ESPAÑOL -->
   <section lang="es">
@@ -46,11 +59,13 @@
     </ul>
 
     <h2>Datos que recopilamos nosotros</h2>
-    <p><strong>Ninguno.</strong> Los juegos no piden registro, no tienen cuentas y no nos envían información personal.
+    <p><strong>Jugando sin conexión o contra bots: ninguno.</strong> Los juegos no piden registro y no nos envían información personal.
       Los récords y las preferencias (por ejemplo, el sonido) se guardan solamente en tu teléfono y se borran al desinstalar el juego.</p>
+    <p>Un solo juego, <strong>Clayfield</strong>, tiene además un modo <strong>Online</strong> opcional para jugar con otras personas. Ese modo sí usa algunos datos: están en <a href="#online-es">Clayfield Online</a>.</p>
 
     <h2>Anuncios (Google AdMob)</h2>
     <p>Los juegos son gratuitos y muestran anuncios de pantalla completa del servicio <strong>Google AdMob</strong>.
+      Algunos ofrecen también anuncios con recompensa, que se ven solo si vos lo elegís.
       Para mostrar y medir los anuncios y prevenir el fraude, Google puede recopilar y procesar datos del dispositivo como:
       el identificador de publicidad de Android, la dirección IP (y la ubicación aproximada que se deduce de ella),
       el modelo del dispositivo y la versión del sistema, e información sobre la interacción con los anuncios.</p>
@@ -60,6 +75,31 @@
       <li>Podés restablecer o eliminar el identificador de publicidad en los ajustes de Android (Privacidad &gt; Anuncios).</li>
       <li>Más información: <a href="https://policies.google.com/technologies/partner-sites?hl=es" rel="noopener">Cómo usa Google la información de las apps que usan sus servicios</a>
         y la <a href="https://policies.google.com/privacy?hl=es" rel="noopener">Política de privacidad de Google</a>.</li>
+    </ul>
+
+    <h2 id="online-es">Clayfield Online</h2>
+    <p>Es opcional y se activa recién cuando aceptás sus <a href="../clayfield/reglas/?lang=es">reglas</a>. No pide correo, contraseña, teléfono ni tu nombre real.
+      Nuestro servidor funciona en <strong>Cloudflare</strong>, que procesa estos datos por cuenta nuestra
+      (<a href="https://www.cloudflare.com/es-es/privacypolicy/" rel="noopener">política de privacidad de Cloudflare</a>).</p>
+    <table>
+      <tr><th>Qué</th><th>Para qué</th><th>Hasta cuándo</th></tr>
+      <tr><td><strong>Perfil:</strong> el nombre que inventás, un código de amigo, un identificador y una clave al azar, el idioma, las fechas de creación y de último uso, y las sanciones si las hubo</td><td>Reconocerte y mostrar tu nombre en la sala</td><td>Hasta que lo borres, o 180 días sin usarlo</td></tr>
+      <tr><td><strong>Amigos,</strong> solicitudes, invitaciones y bloqueos</td><td>Volver a jugar con quien quieras, y no con quien no</td><td>Hasta que los quites o borres tu perfil. Las invitaciones vencen a los 10 minutos</td></tr>
+      <tr><td><strong>Mensajes del chat</strong></td><td>Mostrarlos en la sala y tapar las malas palabras</td><td>Hasta que se cierra la sala</td></tr>
+      <tr><td><strong>Voz,</strong> solo mientras tenés el micrófono abierto</td><td>Hablar con tu equipo</td><td>No se graba. Va cifrada a los teléfonos de tu equipo y nosotros no podemos escucharla</td></tr>
+      <tr><td><strong>Denuncias:</strong> quién denuncia a quién, el motivo y los últimos mensajes de chat de la persona denunciada (hasta 15)</td><td>Cuidar a los jugadores</td><td>90 días</td></tr>
+      <tr><td><strong>Zona aproximada:</strong> latitud y longitud redondeadas a un grado (unos 100 km), que salen de tu dirección IP</td><td>Encontrar una sala cercana</td><td>Hasta que se cierra la sala. No queda en tu perfil</td></tr>
+      <tr><td><strong>Estado del teléfono:</strong> velocidad del juego, procesador, memoria, batería, tipo de red y demora de la conexión</td><td>Elegir qué teléfono lleva la partida</td><td>Hasta que se cierra la sala</td></tr>
+    </table>
+    <ul>
+      <li><strong>Tu dirección IP</strong> hace falta para conectarte. Nuestro servidor no la guarda: solo la mira un momento para frenar abusos.
+        Para que la partida vaya rápida, los teléfonos de una sala se conectan directamente entre sí, así que <strong>las otras personas de la sala podrían averiguar tu dirección IP</strong>.
+        Si la conexión directa no se puede, los datos pasan, cifrados, por un servidor de retransmisión de Cloudflare.</li>
+      <li><strong>Quién los ve:</strong> las personas de la sala ven tu nombre, tus mensajes y tus puntajes; tus amigos, además, si estás jugando. No vendemos estos datos ni los usamos para los anuncios.</li>
+      <li><strong>El micrófono</strong> está siempre cerrado hasta que tocás su botón, y Android te pide permiso la primera vez.</li>
+      <li><strong>Las monedas y los acabados de las armas</strong> se guardan solo en tu teléfono.</li>
+      <li><strong>Borrar todo:</strong> en el juego, Online &gt; tu nombre &gt; Borrar mi perfil online; o desde <a href="../clayfield/borrar-datos/?lang=es">esta página</a>, sin el juego instalado.
+        También podés escribirnos para saber qué datos tenemos o corregirlos.</li>
     </ul>
 
     <h2>Archivo de configuración</h2>
@@ -73,11 +113,12 @@
       información sobre si calificaste ni sobre lo que escribiste, salvo la reseña pública que publiques en la tienda.</p>
 
     <h2>Niños</h2>
-    <p>Los juegos no están dirigidos a menores de 13 años y no recopilamos a sabiendas datos de menores.</p>
+    <p>Los juegos no están dirigidos a menores de 13 años y no recopilamos a sabiendas datos de menores de esa edad.
+      Clayfield Online pide confirmar que tenés 13 años o más. Si una persona menor de 13 creó un perfil, escribinos y lo borramos.</p>
 
     <h2>Seguridad y conservación</h2>
-    <p>Todas las conexiones de los juegos usan HTTPS (cifradas). Como no recopilamos datos, no hay datos nuestros para conservar ni borrar;
-      para eliminar los datos guardados en tu teléfono, desinstalá el juego.</p>
+    <p>Todas las conexiones de los juegos van cifradas. Para eliminar los datos guardados en tu teléfono, desinstalá el juego.
+      Los datos de Clayfield Online se conservan por los plazos de la tabla; Cloudflare puede tener copias de recuperación hasta 30 días más.</p>
 
     <h2>Cambios y contacto</h2>
     <p>Si esta política cambia, se publicará la nueva versión en esta página con su fecha.
@@ -94,11 +135,13 @@
     </ul>
 
     <h2>Data we collect</h2>
-    <p><strong>None.</strong> The games have no sign-up or accounts and do not send personal information to us.
+    <p><strong>Playing offline or against bots: none.</strong> The games have no sign-up and do not send personal information to us.
       High scores and settings (such as sound) are stored only on your phone and are deleted when you uninstall the game.</p>
+    <p>Only one game, <strong>Clayfield</strong>, also has an optional <strong>Online</strong> mode to play with other people. That mode does use some data: see <a href="#online-en">Clayfield Online</a>.</p>
 
     <h2>Advertising (Google AdMob)</h2>
     <p>The games are free and show full-screen ads from <strong>Google AdMob</strong>.
+      Some also offer rewarded ads, which are shown only if you choose to watch them.
       To show and measure ads and to prevent fraud, Google may collect and process device data such as
       the Android advertising ID, IP address (and the approximate location derived from it),
       device model and OS version, and information about interactions with ads.</p>
@@ -108,6 +151,31 @@
       <li>You can reset or delete your advertising ID in Android settings (Privacy &gt; Ads).</li>
       <li>Learn more: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from apps that use its services</a>
         and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
+    </ul>
+
+    <h2 id="online-en">Clayfield Online</h2>
+    <p>It is optional and only starts once you accept its <a href="../clayfield/reglas/?lang=en">rules</a>. It does not ask for your e-mail, a password, your phone number or your real name.
+      Our server runs on <strong>Cloudflare</strong>, which processes this data on our behalf
+      (<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>).</p>
+    <table>
+      <tr><th>What</th><th>What for</th><th>For how long</th></tr>
+      <tr><td><strong>Profile:</strong> the name you make up, a friend code, a random identifier and key, your language, the dates it was created and last used, and penalties if any</td><td>To recognise you and show your name in the room</td><td>Until you delete it, or 180 days without use</td></tr>
+      <tr><td><strong>Friends,</strong> requests, invitations and blocks</td><td>To play again with the people you want, and not with those you do not</td><td>Until you remove them or delete your profile. Invitations expire after 10 minutes</td></tr>
+      <tr><td><strong>Chat messages</strong></td><td>To show them in the room and hide swear words</td><td>Until the room closes</td></tr>
+      <tr><td><strong>Voice,</strong> only while your microphone is on</td><td>To talk with your team</td><td>It is not recorded. It goes encrypted to your team's phones and we cannot listen to it</td></tr>
+      <tr><td><strong>Reports:</strong> who reports whom, the reason and the last chat messages of the reported person (up to 15)</td><td>To look after the players</td><td>90 days</td></tr>
+      <tr><td><strong>Approximate area:</strong> latitude and longitude rounded to one degree (about 100 km), taken from your IP address</td><td>To find a room near you</td><td>Until the room closes. It is not kept in your profile</td></tr>
+      <tr><td><strong>State of the phone:</strong> speed of the game, processor, memory, battery, type of network and delay of the connection</td><td>To choose which phone runs the match</td><td>Until the room closes</td></tr>
+    </table>
+    <ul>
+      <li><strong>Your IP address</strong> is needed to connect you. Our server does not store it: it only looks at it for a moment to stop abuse.
+        To keep the match fast, the phones in a room connect directly with each other, so <strong>the other people in the room could find out your IP address</strong>.
+        If a direct connection is not possible, the data goes, encrypted, through a relay server of Cloudflare.</li>
+      <li><strong>Who sees it:</strong> the people in the room see your name, your messages and your scores; your friends also see whether you are playing. We do not sell this data or use it for ads.</li>
+      <li><strong>The microphone</strong> is always off until you tap its button, and Android asks for your permission the first time.</li>
+      <li><strong>Coins and weapon finishes</strong> are kept only on your phone.</li>
+      <li><strong>Deleting everything:</strong> in the game, Online &gt; your name &gt; Delete my online profile; or from <a href="../clayfield/borrar-datos/?lang=en">this page</a>, without the game installed.
+        You can also write to us to know what data we have or to correct it.</li>
     </ul>
 
     <h2>Configuration file</h2>
@@ -120,20 +188,97 @@
       you rated or what you wrote, other than any public review you post on the store.</p>
 
     <h2>Children</h2>
-    <p>The games are not directed to children under 13 and we do not knowingly collect data from children.</p>
+    <p>The games are not directed to children under 13 and we do not knowingly collect data from children under that age.
+      Clayfield Online asks you to confirm that you are 13 or older. If someone under 13 has made a profile, write to us and we will delete it.</p>
 
     <h2>Security and retention</h2>
-    <p>All connections made by the games use HTTPS (encrypted). Since we collect no data, we have none to retain or delete;
-      to remove the data stored on your phone, uninstall the game.</p>
+    <p>All connections made by the games are encrypted. To remove the data stored on your phone, uninstall the game.
+      Clayfield Online data is kept for the periods in the table; Cloudflare may hold recovery copies for up to 30 more days.</p>
 
     <h2>Changes and contact</h2>
     <p>If this policy changes, the new version will be posted on this page with its date.
       Questions: <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a></p>
   </section>
+
+  <!-- ===================================================== PORTUGUÊS -->
+  <section lang="pt" hidden>
+    <h2>A que se aplica</h2>
+    <p>Esta política se aplica aos jogos para Android publicados pela <strong>JDG Development</strong> no Google Play:</p>
+    <ul class="apps">
+      <li>Bonbon Match</li><li>Tower Blocks</li><li>Juicy Slice</li><li>Boing Up!</li><li>Firefly Flight</li>
+      <li>Sunset Racer</li><li>Bounce Back</li><li>The Chroma Incident</li><li>Ninja vs EVILCORP</li><li>Voltbots</li><li>Clayfield</li><li>Griddrop</li>
+    </ul>
+
+    <h2>Dados que nós coletamos</h2>
+    <p><strong>Jogando sem conexão ou contra bots: nenhum.</strong> Os jogos não pedem cadastro e não nos enviam informações pessoais.
+      Os recordes e as preferências (por exemplo, o som) ficam guardados só no seu celular e são apagados ao desinstalar o jogo.</p>
+    <p>Um único jogo, <strong>Clayfield</strong>, tem também um modo <strong>Online</strong> opcional para jogar com outras pessoas. Esse modo usa alguns dados: estão em <a href="#online-pt">Clayfield Online</a>.</p>
+
+    <h2>Anúncios (Google AdMob)</h2>
+    <p>Os jogos são gratuitos e mostram anúncios de tela cheia do serviço <strong>Google AdMob</strong>.
+      Alguns oferecem também anúncios com recompensa, que aparecem só se você escolher.
+      Para mostrar e medir os anúncios e prevenir fraudes, o Google pode coletar e processar dados do dispositivo como
+      o identificador de publicidade do Android, o endereço IP (e a localização aproximada deduzida dele),
+      o modelo do dispositivo e a versão do sistema, e informações sobre a interação com os anúncios.</p>
+    <ul>
+      <li>No Espaço Econômico Europeu, no Reino Unido e na Suíça, pedimos o seu consentimento antes de mostrar anúncios personalizados.
+        Você pode mudar a sua escolha quando quiser em <em>Opções de privacidade</em>, no menu de pausa do jogo.</li>
+      <li>Você pode redefinir ou apagar o identificador de publicidade nas configurações do Android (Privacidade &gt; Anúncios).</li>
+      <li>Mais informações: <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" rel="noopener">Como o Google usa informações de apps que usam os serviços dele</a>
+        e a <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener">Política de Privacidade do Google</a>.</li>
+    </ul>
+
+    <h2 id="online-pt">Clayfield Online</h2>
+    <p>É opcional e só começa quando você aceita as suas <a href="../clayfield/reglas/?lang=pt">regras</a>. Não pede e-mail, senha, telefone nem o seu nome verdadeiro.
+      O nosso servidor funciona na <strong>Cloudflare</strong>, que processa estes dados em nosso nome
+      (<a href="https://www.cloudflare.com/pt-br/privacypolicy/" rel="noopener">política de privacidade da Cloudflare</a>).</p>
+    <table>
+      <tr><th>O quê</th><th>Para quê</th><th>Até quando</th></tr>
+      <tr><td><strong>Perfil:</strong> o nome que você inventa, um código de amigo, um identificador e uma chave aleatórios, o idioma, as datas de criação e de último uso, e as punições, se houve</td><td>Reconhecer você e mostrar o seu nome na sala</td><td>Até você apagar, ou 180 dias sem usar</td></tr>
+      <tr><td><strong>Amigos,</strong> pedidos, convites e bloqueios</td><td>Jogar de novo com quem você quiser, e não com quem não quiser</td><td>Até você tirar ou apagar o seu perfil. Os convites vencem em 10 minutos</td></tr>
+      <tr><td><strong>Mensagens do chat</strong></td><td>Mostrar na sala e esconder os palavrões</td><td>Até a sala fechar</td></tr>
+      <tr><td><strong>Voz,</strong> só enquanto o seu microfone está aberto</td><td>Falar com a sua equipe</td><td>Não é gravada. Vai criptografada para os celulares da sua equipe e nós não podemos ouvir</td></tr>
+      <tr><td><strong>Denúncias:</strong> quem denuncia quem, o motivo e as últimas mensagens de chat da pessoa denunciada (até 15)</td><td>Cuidar dos jogadores</td><td>90 dias</td></tr>
+      <tr><td><strong>Região aproximada:</strong> latitude e longitude arredondadas para um grau (cerca de 100 km), obtidas do seu endereço IP</td><td>Encontrar uma sala perto de você</td><td>Até a sala fechar. Não fica no seu perfil</td></tr>
+      <tr><td><strong>Estado do celular:</strong> velocidade do jogo, processador, memória, bateria, tipo de rede e demora da conexão</td><td>Escolher qual celular leva a partida</td><td>Até a sala fechar</td></tr>
+    </table>
+    <ul>
+      <li><strong>O seu endereço IP</strong> é necessário para conectar você. O nosso servidor não o guarda: só olha por um momento para frear abusos.
+        Para a partida ser rápida, os celulares de uma sala se conectam diretamente entre si, então <strong>as outras pessoas da sala poderiam descobrir o seu endereço IP</strong>.
+        Se a conexão direta não for possível, os dados passam, criptografados, por um servidor de retransmissão da Cloudflare.</li>
+      <li><strong>Quem vê:</strong> as pessoas da sala veem o seu nome, as suas mensagens e a sua pontuação; os seus amigos veem também se você está jogando. Não vendemos estes dados nem os usamos para os anúncios.</li>
+      <li><strong>O microfone</strong> fica sempre fechado até você tocar no botão, e o Android pede a sua permissão na primeira vez.</li>
+      <li><strong>As moedas e os acabamentos das armas</strong> ficam guardados só no seu celular.</li>
+      <li><strong>Apagar tudo:</strong> no jogo, Online &gt; o seu nome &gt; Apagar meu perfil online; ou <a href="../clayfield/borrar-datos/?lang=pt">nesta página</a>, sem o jogo instalado.
+        Você também pode escrever para saber que dados temos ou para corrigi-los.</li>
+    </ul>
+
+    <h2>Arquivo de configuração</h2>
+    <p>Ao abrir, cada jogo baixa um pequeno arquivo de <code>javierggregorio.github.io</code> (GitHub Pages) para ajustar,
+      por exemplo, a frequência dos anúncios. Esse arquivo não contém nem recebe dados pessoais; como qualquer site,
+      o GitHub pode registrar o endereço IP da conexão
+      (<a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaração de privacidade do GitHub</a>).</p>
+
+    <h2>Avaliações no Google Play</h2>
+    <p>Os jogos podem mostrar a janela de avaliação do Google Play. Ela é controlada pelo próprio Google Play; nós não recebemos
+      informações sobre se você avaliou nem sobre o que escreveu, exceto a avaliação pública que você publicar na loja.</p>
+
+    <h2>Crianças</h2>
+    <p>Os jogos não são dirigidos a menores de 13 anos e não coletamos de propósito dados de menores dessa idade.
+      O Clayfield Online pede para confirmar que você tem 13 anos ou mais. Se uma pessoa menor de 13 criou um perfil, escreva para nós e o apagamos.</p>
+
+    <h2>Segurança e conservação</h2>
+    <p>Todas as conexões dos jogos são criptografadas. Para apagar os dados guardados no seu celular, desinstale o jogo.
+      Os dados do Clayfield Online são mantidos pelos prazos da tabela; a Cloudflare pode ter cópias de recuperação por até 30 dias a mais.</p>
+
+    <h2>Mudanças e contato</h2>
+    <p>Se esta política mudar, a nova versão será publicada nesta página com a sua data.
+      Dúvidas: <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a></p>
+  </section>
 </main>
 <script>
   (function () {
-    var titles = { es: 'Política de privacidad', en: 'Privacy policy' };
+    var titles = { es: 'Política de privacidad', en: 'Privacy policy', pt: 'Política de privacidade' };
     function show(lang) {
       document.querySelectorAll('section[lang]').forEach(function (s) { s.hidden = s.lang !== lang; });
       document.querySelectorAll('.langs button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
@@ -141,8 +286,8 @@
       document.getElementById('title').textContent = titles[lang];
     }
     document.querySelectorAll('.langs button').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.lang); }); });
-    var q = /[?&]lang=(es|en)/.exec(location.search);
-    show(q ? q[1] : (/^es\b/i.test(navigator.language || '') ? 'es' : 'en'));
+    var q = /[?&]lang=(es|en|pt)/.exec(location.search), own = (/^(es|pt)\b/i.exec(navigator.language || '') || ['en'])[0].toLowerCase();
+    show(q ? q[1] : own);
   })();
 </script>
 </body>

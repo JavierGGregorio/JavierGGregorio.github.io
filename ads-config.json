@@ -23,7 +23,9 @@
     "com.jdeg.ninjavsevilcorp": { "interstitialId": "", "testMode": true },
     "com.jdeg.sunsetracer":    { "interstitialId": "", "testMode": true },
     "com.jdeg.voltbots":       { "interstitialId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 120 },
-    "com.jdeg.clayfield":      { "interstitialId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 120 },
+    "com.jdeg.clayfield":      { "interstitialId": "", "rewardedId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 120,
+      "online": { "_nota": "turnLimitGB es el tope de GB del TURN de Cloudflare en 31 dias (los gratis son 1000). Mas de 980 cuenta como 980; con 0 se apaga.",
+                  "enabled": true, "turnLimitGB": 900, "url": "" } },
     "com.jdeg.griddrop":        { "interstitialId": "", "rewardedId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 90 }
   }
 }

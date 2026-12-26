@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrar tus datos de Clayfield · Delete your Clayfield data — JDG Development</title>
+<meta name="description" content="Cómo borrar los datos del modo Online de Clayfield, de JDG Development.">
+<style>
+  :root { --ink: #1d2433; --muted: #5b6478; --line: #e3e6ee; --accent: #3a6df0; --bg: #f7f8fb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0; }
+  h2 { font-size: 1.15rem; margin: 2em 0 .4em; }
+  p, li { color: var(--ink); }
+  .muted { color: var(--muted); font-size: .95rem; }
+  .langs { display: flex; gap: 6px; }
+  .langs button { font: inherit; font-size: .9rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  section[lang] { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 8px 24px 24px; margin-top: 16px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  .apps { columns: 2; column-gap: 24px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); }
+  @media (max-width: 640px) {
+    table, tbody, tr, td { display: block; }
+    tr:first-child { display: none; }
+    tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    td { padding: 2px 0; border: 0; }
+    td + td { color: var(--muted); }
+    [lang="es"] td:nth-child(2)::before { content: 'Para qué: '; font-weight: 600; } [lang="es"] td:nth-child(3)::before { content: 'Hasta cuándo: '; font-weight: 600; }
+    [lang="en"] td:nth-child(2)::before { content: 'What for: '; font-weight: 600; } [lang="en"] td:nth-child(3)::before { content: 'For how long: '; font-weight: 600; }
+    [lang="pt"] td:nth-child(2)::before { content: 'Para quê: '; font-weight: 600; } [lang="pt"] td:nth-child(3)::before { content: 'Até quando: '; font-weight: 600; }
+  }
+  @media (max-width: 520px) { .apps { columns: 1; } section[lang] { padding: 4px 16px 18px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title">Borrar tus datos de Clayfield</h1>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">Español</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+      <button type="button" data-lang="pt" aria-pressed="false">Português</button>
+    </div>
+  </header>
+  <p class="muted">JDG Development · Última actualización / Last updated: 25-12-2026</p>
+
+  <section lang="es">
+<p>Esta página es para el juego <strong>Clayfield</strong>, de <strong>JDG Development</strong>. Solo su modo Online guarda datos en nuestro servidor. Si nunca jugaste online, no tenemos nada tuyo.</p>
+
+    <h2>Desde el juego: se borra al instante</h2>
+    <ol>
+      <li>Abrí Clayfield y tocá <strong>Online</strong>.</li>
+      <li>Tocá <strong>tu nombre</strong>, arriba.</li>
+      <li>Elegí <strong>Borrar mi perfil online</strong> y confirmá con <strong>Borrar</strong>.</li>
+    </ol>
+
+    <h2>Sin el juego instalado</h2>
+    <p>Escribinos a <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a> con el asunto «Borrar Clayfield» y tu <strong>código de amigo</strong> (las 8 letras y números de la página Online del juego).
+      Si no lo tenés, decinos qué nombre usabas y en qué días jugaste. Podemos pedirte algún dato más para confirmar que el perfil es tuyo. Lo borramos dentro de los 30 días.</p>
+
+    <h2>Qué se borra</h2>
+    <ul>
+      <li>Tu nombre en el juego, tu código de amigo y la clave que identifica a tu teléfono.</li>
+      <li>Tus amigos, solicitudes, invitaciones y bloqueos.</li>
+      <li>Las denuncias que hiciste y las que recibiste, con los mensajes de chat que traían.</li>
+    </ul>
+
+    <h2>Qué queda y por cuánto tiempo</h2>
+    <ul>
+      <li><strong>Copias de recuperación</strong> de Cloudflare, el proveedor de nuestro servidor: hasta 30 días. Después desaparecen.</li>
+      <li><strong>El chat de una sala abierta:</strong> se borra cuando la sala se cierra.</li>
+      <li><strong>Tus ajustes y monedas:</strong> están solo en tu teléfono. Se borran al desinstalar el juego.</li>
+      <li><strong>Los datos de los anuncios</strong> los maneja Google: mirá la <a href="../../privacy/?lang=es">política de privacidad</a>.</li>
+    </ul>
+    <p>Si pasás 180 días sin usar el modo Online, tu perfil se borra solo.</p>
+  </section>
+
+  <section lang="en" hidden>
+<p>This page is for the game <strong>Clayfield</strong>, by <strong>JDG Development</strong>. Only its Online mode keeps data on our server. If you have never played online, we have nothing of yours.</p>
+
+    <h2>From the game: deleted at once</h2>
+    <ol>
+      <li>Open Clayfield and tap <strong>Online</strong>.</li>
+      <li>Tap <strong>your name</strong>, at the top.</li>
+      <li>Choose <strong>Delete my online profile</strong> and confirm with <strong>Delete</strong>.</li>
+    </ol>
+
+    <h2>Without the game installed</h2>
+    <p>Write to <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a> with the subject “Delete Clayfield” and your <strong>friend code</strong> (the 8 letters and numbers on the game's Online page).
+      If you do not have it, tell us the name you used and the days you played. We may ask for something else to confirm that the profile is yours. We delete it within 30 days.</p>
+
+    <h2>What is deleted</h2>
+    <ul>
+      <li>Your name in the game, your friend code and the key that identifies your phone.</li>
+      <li>Your friends, requests, invitations and blocks.</li>
+      <li>The reports you made and those made about you, with the chat messages they carried.</li>
+    </ul>
+
+    <h2>What stays, and for how long</h2>
+    <ul>
+      <li><strong>Recovery copies</strong> kept by Cloudflare, our server provider: up to 30 days. Then they are gone.</li>
+      <li><strong>The chat of an open room:</strong> it is deleted when the room closes.</li>
+      <li><strong>Your settings and coins:</strong> they are only on your phone. They are deleted when you uninstall the game.</li>
+      <li><strong>Advertising data</strong> is handled by Google: see the <a href="../../privacy/?lang=en">privacy policy</a>.</li>
+    </ul>
+    <p>If you go 180 days without using the Online mode, your profile is deleted by itself.</p>
+  </section>
+
+  <section lang="pt" hidden>
+<p>Esta página é para o jogo <strong>Clayfield</strong>, da <strong>JDG Development</strong>. Só o modo Online guarda dados no nosso servidor. Se você nunca jogou online, não temos nada seu.</p>
+
+    <h2>Pelo jogo: é apagado na hora</h2>
+    <ol>
+      <li>Abra o Clayfield e toque em <strong>Online</strong>.</li>
+      <li>Toque no <strong>seu nome</strong>, no alto.</li>
+      <li>Escolha <strong>Apagar meu perfil online</strong> e confirme com <strong>Apagar</strong>.</li>
+    </ol>
+
+    <h2>Sem o jogo instalado</h2>
+    <p>Escreva para <a href="mailto:legendariaonline@giga0.com">legendariaonline@giga0.com</a> com o assunto «Apagar Clayfield» e o seu <strong>código de amigo</strong> (as 8 letras e números da página Online do jogo).
+      Se não tiver o código, diga que nome você usava e em que dias jogou. Podemos pedir mais algum dado para confirmar que o perfil é seu. Apagamos em até 30 dias.</p>
+
+    <h2>O que é apagado</h2>
+    <ul>
+      <li>O seu nome no jogo, o seu código de amigo e a chave que identifica o seu celular.</li>
+      <li>Os seus amigos, pedidos, convites e bloqueios.</li>
+      <li>As denúncias que você fez e as que recebeu, com as mensagens de chat que traziam.</li>
+    </ul>
+
+    <h2>O que fica, e por quanto tempo</h2>
+    <ul>
+      <li><strong>Cópias de recuperação</strong> da Cloudflare, o provedor do nosso servidor: até 30 dias. Depois desaparecem.</li>
+      <li><strong>O chat de uma sala aberta:</strong> é apagado quando a sala fecha.</li>
+      <li><strong>Os seus ajustes e moedas:</strong> estão só no seu celular. São apagados ao desinstalar o jogo.</li>
+      <li><strong>Os dados dos anúncios</strong> são tratados pelo Google: veja a <a href="../../privacy/?lang=pt">política de privacidade</a>.</li>
+    </ul>
+    <p>Se você passar 180 dias sem usar o modo Online, o seu perfil é apagado sozinho.</p>
+  </section>
+</main>
+<script>
+  (function () {
+    var titles = { es: 'Borrar tus datos de Clayfield', en: 'Delete your Clayfield data', pt: 'Apagar os seus dados do Clayfield' };
+    function show(lang) {
+      document.querySelectorAll('section[lang]').forEach(function (s) { s.hidden = s.lang !== lang; });
+      document.querySelectorAll('.langs button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+      document.documentElement.lang = lang;
+      document.getElementById('title').textContent = titles[lang];
+    }
+    document.querySelectorAll('.langs button').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.lang); }); });
+    var q = /[?&]lang=(es|en|pt)/.exec(location.search), own = (/^(es|pt)\b/i.exec(navigator.language || '') || ['en'])[0].toLowerCase();
+    show(q ? q[1] : own);
+  })();
+</script>
+</body>
+</html>
