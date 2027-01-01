@@ -28,6 +28,7 @@
     "com.jdeg.clayfield":      { "interstitialId": "", "rewardedId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 120,
       "online": { "_nota": "turnLimitGB es el tope de GB del TURN de Cloudflare en 31 dias (los gratis son 1000). Mas de 980 cuenta como 980; con 0 se apaga.",
                   "enabled": true, "turnLimitGB": 900, "url": "https://clayfield-online.jdeg-games.workers.dev" } },
-    "com.jdeg.griddrop":        { "interstitialId": "", "rewardedId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 90 }
+    "com.jdeg.griddrop":        { "interstitialId": "", "rewardedId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 90 },
+    "com.jdeg.grandpadrain":    { "interstitialId": "", "rewardedId": "", "testMode": true, "firstBreak": 1, "everyBreaks": 1, "minIntervalSeconds": 120 }
   }
 }
